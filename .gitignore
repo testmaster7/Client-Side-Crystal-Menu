@@ -1,0 +1,5 @@
+deps/
+work/
+out/
+__pycache__/
+*.class
