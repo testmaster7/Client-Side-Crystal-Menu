@@ -1,23 +1,42 @@
 # Client Side Crystal Menu
 
+Made by testmaster7 · [Discord](https://discord.gg/1989xcpvp) · [Latest release](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/tag/v2026.12.17)
+
 ## Fabric downloads
 
-Install one JAR for your Minecraft version with Fabric API. Remove the older copy first. Mod Menu is optional. Minecraft’s language setting selects English, Spanish, French, German or Japanese. English is the fallback.
+Choose one JAR for your exact Minecraft version. Remove any older copy from your mods folder. Install the matching [Fabric API](https://modrinth.com/mod/fabric-api). Use Java 21 for 1.21.x or Java 25 for 26.x.
 
-[26.4](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.4.jar) | [26.3](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.3.jar) | [26.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.2.jar) | [26.1.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.2.jar) | [26.1.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.1.jar) | [26.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.jar) | [1.21.11](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.11.jar) | [1.21.10](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.10.jar) | [1.21.9](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.9.jar) | [1.21.8](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.8.jar) | [1.21.7](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.7.jar) | [1.21.6](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.6.jar) | [1.21.5](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.5.jar) | [1.21.4](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.4.jar) | [1.21.3](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.3.jar) | [1.21.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.2.jar) | [1.21.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.1.jar) | [1.21](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.jar)
+[Mod Menu](https://modrinth.com/mod/modmenu) is optional. Open **Mods → Client Side Crystal Menu → Configure** to change settings. The interface follows Minecraft’s language setting for Spanish, French, German and Japanese, with English as the fallback.
+
+Use Mod Menu to edit settings. Without it, the mod runs with saved settings or defaults.
+
+| Minecraft | Download |
+| --- | --- |
+| 26.4 | [Download 26.4](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.4.jar) |
+| 26.3 | [Download 26.3](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.3.jar) |
+| 26.2 | [Download 26.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.2.jar) |
+| 26.1.2 | [Download 26.1.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.2.jar) |
+| 26.1.1 | [Download 26.1.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.1.jar) |
+| 26.1 | [Download 26.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B26.1.jar) |
+| 1.21.11 | [Download 1.21.11](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.11.jar) |
+| 1.21.10 | [Download 1.21.10](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.10.jar) |
+| 1.21.9 | [Download 1.21.9](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.9.jar) |
+| 1.21.8 | [Download 1.21.8](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.8.jar) |
+| 1.21.7 | [Download 1.21.7](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.7.jar) |
+| 1.21.6 | [Download 1.21.6](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.6.jar) |
+| 1.21.5 | [Download 1.21.5](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.5.jar) |
+| 1.21.4 | [Download 1.21.4](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.4.jar) |
+| 1.21.3 | [Download 1.21.3](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.3.jar) |
+| 1.21.2 | [Download 1.21.2](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.2.jar) |
+| 1.21.1 | [Download 1.21.1](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.1.jar) |
+| 1.21 | [Download 1.21](https://github.com/testmaster7/Client-Side-Crystal-Menu/releases/download/v2026.12.17/client-side-crystal-menu-1.0.1%2B1.21.jar) |
 
 ![Crystal over obsidian](icon.png)
-
-
-## Install
-
-1. Use [Fabric Loader](https://fabricmc.net/use/installer/) 0.19.3 or newer and a [Mod Menu](https://modrinth.com/mod/modmenu/versions) build for your exact Minecraft version. Install any dependencies that Mod Menu lists.
-2. Put **one** matching Client Side Crystal Menu JAR in your instance's mods folder. Remove other crystal preview mods to avoid drawing two previews. No YACL or Silicon dependency is needed for this mod.
-3. Open **Mods → Client Side Crystal Menu → sliders**. Pick your settings and press **Save**. Escape and Cancel discard edits. There is no settings keybind. With Mod Menu absent the mod uses its saved settings or defaults.
 
 ## How it works
 
 | Option | Default | Effect |
+| --- | --- | --- |
 | Instant | On | Shows a temporary model on locally accepted end crystal use above obsidian or bedrock. It never enters the world's entity list. |
 | Seamless | On | Preserves animation phase when the real crystal arrives at that position. |
 | Instant Arm Swing | Off | Starts the local swing animation immediately on crystal use or attack. |
@@ -34,10 +53,6 @@ Choose **Motion → Slow & Instant** for immediate previews at half speed. **Van
 This mod has no server or tier-list endorsement. Ask staff about this exact build before using it in ranked games or on a server with a mod whitelist. Permission for another mod does not cover this one. Leave Crystal Optimizer off unless permitted. The visual option does not remove entities, clear hitboxes, accelerate placement, send extra actions or reduce ping. It differs from optimizers that remove local entities.
 
 Delayed or rejected placements can display briefly. A matching pickup during the correction window may also have its pop suppressed. The mod cannot identify server intent from a count update alone.
-
-## Versions and checks
-
-Fabric builds cover 1.21, 1.21.1–1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3 and 26.4. Use Java 21 for 1.21.x and Java 25 for 26.x. See [verification results](CHECKS.md). This is an independent implementation inspired by [Client Side Crystals](https://modrinth.com/mod/clientsidecrystals), with its own three-tab vanilla interface.
 
 ## Build from source
 
