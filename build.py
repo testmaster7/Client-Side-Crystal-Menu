@@ -102,6 +102,7 @@ mix={'required':True,'package':base+'.mixin','compatibilityLevel':'JAVA_21','cli
 dest=Path('out')/('client-side-crystal-menu-1.0.0+'+v+'.jar')
 dest.unlink(missing_ok=True)
 with zipfile.ZipFile(work/'raw.jar','w',8) as z:
+ for f in Path('resources/assets').rglob('*.json'):z.write(f,f.relative_to('resources'))
  for f in out.rglob('*.class'):z.write(f,f.relative_to(out))
  z.writestr('fabric.mod.json',json.dumps(meta,indent=2));z.writestr('cscm.mixins.json',json.dumps(mix,indent=2));z.write('icon.png')
 if legacy:
